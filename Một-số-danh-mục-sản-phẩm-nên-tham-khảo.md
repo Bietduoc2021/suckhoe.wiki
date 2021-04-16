@@ -4,21 +4,21 @@
 ## [Đau nửa đầu](http://bietduoc.net/dau-nua-dau/)
 ## [Đông trùng hạ thảo](http://bietduoc.net/dong-trung-ha-thao/)
 ## [Giảm cân](http://bietduoc.net/giam-can/)
-## Giảm Mỡ Bụng
+## [Giảm mỡ bụng](http://bietduoc.net/giam-mo-bung/)
 ## [Giãn tĩnh mạch chân](http://bietduoc.net/gian-tinh-mach-chan/)
-## Kem Đặc Trị
-## Ký Sinh Trùng
-## Lang Ben
-## Lợi Sữa
-## Ngáy Ngủ
-## Sâm Hàn Quốc
-## Serum
-## Sinh Lý Nam
+## [Kem đặc trị](http://bietduoc.net/kem-dac-tri/)
+## [Ký sinh trùng](http://bietduoc.net/ky-sinh-trung/)
+## [Lang ben](http://bietduoc.net/lang-ben/)
+## [Lợi sữa](http://bietduoc.net/loi-sua/)
+## [Ngáy ngủ](http://bietduoc.net/ngay-ngu/)
+## [Sâm hàn quốc](http://bietduoc.net/sam-han-quoc/)
+## [Serum](http://bietduoc.net/serum/)
+## [Sinh lý nam](http://bietduoc.net/sinh-ly-nam/)
 ## [Sỏi thận](http://bietduoc.net/soi-than/)
-## Tăng Cường Tiêu Hóa
-## Tăng Vòng 1
-## Táo Bón
-## To Dương Vật
+## [Tăng cường tiêu hóa](http://bietduoc.net/tang-cuong-tieu-hoa/)
+## [Tăng vòng 1](http://bietduoc.net/tang-vong-1/)
+## [Táo bón](http://bietduoc.net/tao-bon/)
+## [To dương vật](http://bietduoc.net/to-duong-vat/)
 ## [Trào ngược dạ dày](http://bietduoc.net/trao-nguoc-da-day/)
 ## [Vảy nến](http://bietduoc.net/vay-nen/)
 ## [Xương khớp](http://bietduoc.net/xuong-khop/)
