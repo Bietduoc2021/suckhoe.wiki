@@ -20,5 +20,5 @@
 ## Táo Bón
 ## To Dương Vật
 ## trào ngược dạ dày
-## Vảy Nến
+## 
 ## Xương Khớp
