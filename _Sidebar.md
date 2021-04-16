@@ -20,5 +20,6 @@
 ## Táo Bón
 ## To Dương Vật
 ## trào ngược dạ dày
-## 
+## [Vảy nến](http://bietduoc.net/vay-nen/)
 ## Xương Khớp
+
